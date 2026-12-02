@@ -9,14 +9,16 @@ Wednesday I forgot both. Thursday I billed you for the memory.
 Friday I asked what a weekend is."
 v2 (final): the Friday punchline became a search query -- a machine's own
 angle, tighter and fresher than asking what a weekend is.
+v3 (final): the Friday punchline became a filed ticket with a 404 -- a
+machine's own angle, and Wednesday trimmed to "forgot" to stay in budget.
 """
 
 import os
 
 ENTRY = (
     "Monday I summarized your week. Tuesday I apologized for it. "
-    "Wednesday I forgot both. Thursday I billed you for the memory. "
-    "Friday I searched for 'weekend'."
+    "Wednesday I forgot. Thursday I billed you for the memory. "
+    "Friday I filed a ticket: 'weekend' 404."
 )
 
 
